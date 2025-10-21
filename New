@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Du Lịch Việt Nam</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f8ff;
+    }
+    header, footer {
+      background-color: #007acc;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+    main {
+      padding: 20px;
+    }
+    h1, h2 {
+      color: #004080;
+    }
+    ul {
+      list-style-type: square;
+      margin-left: 20px;
+    }
+    img {
+      margin: 10px 0;
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+    a {
+      color: #007acc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Khám Phá Việt Nam</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Địa điểm nổi tiếng</h2>
+      <p>Việt Nam có nhiều địa điểm du lịch tuyệt đẹp mà bạn nên ghé thăm:</p>
+      <ul>
+        <li>Vịnh Hạ Long</li>
+        <li>Phố cổ Hội An</li>
+        <li>Đà Lạt - Thành phố ngàn hoa</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Hình ảnh Việt Nam</h2>
+      <img src="https://cdn-media.sforum.vn/storage/app/media/ctv_seo3/anh-vinh-ha-long-thumbnail.jpg" alt="Vịnh Hạ Long" width="600">
+      <img src="https://cdn.vntrip.vn/cam-nang/wp-content/uploads/2017/08/pho-co-hoi-an-e1504760193217.jpg" alt="Phố cổ Hội An" width="600">
+      <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSgtN0ffSt8KIULEKF0B5EGPa-NU_bvVGNEGH363mH_bRex_Yo_2TXNDioCdGVg2MaVbn7Sx_DwXMCrf_aloLrdghLlGp4UCUCishBzXA" alt="Đà Lạt" width="600">
+    </section>
+
+    <section>
+      <h2>Tìm hiểu thêm</h2>
+      <p>Bạn có thể tìm hiểu thêm về du lịch Việt Nam tại 
+        <a href="https://vietnam.travel" target="_blank">Vietnam Travel</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Khám Phá Việt Nam</p>
+  </footer>
+
+</body>
+</html>
